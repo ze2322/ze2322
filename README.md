@@ -1,7 +1,7 @@
 <h1 align="center">Ziad Mazloum Mohammed</h1>
 
 <p align="center">
-  <strong>AI / ML Engineer</strong> · Computer Science student at the Arab Open University · Egypt
+  <strong>AI / ML Engineer</strong> · B.Sc. Computer Science (AI), First Class Honours, The Open University (UK) · Cairo, Egypt
 </p>
 
 <p align="center">
@@ -10,8 +10,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ze2322?tab=repositories"><img src="https://img.shields.io/badge/Open_to-work_&_internships-2ea44f?style=flat-square" alt="Open to work and internships"></a>
-  <a href="mailto:zezomazloum@gmail.com"><img src="https://img.shields.io/badge/Email-zezomazloum@gmail.com-informational?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://github.com/ze2322?tab=repositories"><img src="https://img.shields.io/badge/Open_to-AI_%2F_ML_Engineer_roles-2ea44f?style=flat-square" alt="Open to AI / ML Engineer roles"></a>
+  <a href="mailto:ziadmazloum@outlook.com"><img src="https://img.shields.io/badge/Email-ziadmazloum@outlook.com-informational?style=flat-square&logo=microsoftoutlook&logoColor=white" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/ziad-mazloum-mohammed-925b83171"><img src="https://img.shields.io/badge/LinkedIn-Ziad_Mazloum-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
 ---
@@ -62,9 +63,10 @@ rather than a stack trace. A model is one component of a working system.
 
 ## Currently
 
-Finishing my Computer Science degree, where my graduation project is the deepfake
-detection system above. Looking for **AI/ML engineering roles or internships** — remote,
-or in Egypt.
+Graduated with a First Class Honours B.Sc. in Computer Science (AI) from The Open University (UK);
+my graduation project is the deepfake detection system above. Since mid-2024 I have worked as a
+freelance AI engineer on Upwork, delivering LLM, RAG and agent solutions for startup clients.
+Looking for **AI / ML Engineer roles** — in Egypt, the Gulf, or remote.
 
 The fastest way to see how I work is the
 [Retail Analytics Copilot](https://github.com/ze2322/retail-analytics-copilot) README:
@@ -72,5 +74,5 @@ it explains why the agent falls back the way it does, and what the design does n
 cover.
 
 <p align="center">
-  <a href="mailto:zezomazloum@gmail.com">zezomazloum@gmail.com</a>
+  <a href="mailto:ziadmazloum@outlook.com">ziadmazloum@outlook.com</a>
 </p>
